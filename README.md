@@ -21,7 +21,7 @@ measurements taken from a digitized fine-needle aspirate (FNA) image.
 ## Project structure
 
 ```
-CodeAlpha_DiseasePrediction/
+DiseasePrediction/
 ├── backend/
 │   ├── app.py                  # Flask server + REST API
 │   ├── requirements.txt
@@ -121,15 +121,3 @@ Random Forest was selected as the best model:
 
 (Full breakdown for all 3 models saved in `backend/model/metrics.json`.)
 
-## ⚠️ Disclaimer
-
-This is an **educational internship project**, not a medical device. It must
-never be used for actual clinical diagnosis. Always highlight this in your
-video/LinkedIn post as good practice when presenting healthcare ML projects.
-
-## Submission checklist (per CodeAlpha instructions)
-
-- [ ] Push this folder to a GitHub repo named `CodeAlpha_DiseasePrediction`
-- [ ] Record a short video walking through the code + demo
-- [ ] Post on LinkedIn tagging @CodeAlpha with the video + GitHub link
-- [ ] Submit via the CodeAlpha submission form
