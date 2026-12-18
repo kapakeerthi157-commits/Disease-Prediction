@@ -1,6 +1,6 @@
-# CodeAlpha_DiseasePrediction
+DiseasePrediction
 
-**CodeAlpha Machine Learning Internship — Task 4: Disease Prediction from Medical Data**
+**Machine Learning Internship — Task 4: Disease Prediction from Medical Data**
 
 Predicts whether a breast tumor is **benign** or **malignant** from cell-nuclei
 measurements taken from a digitized fine-needle aspirate (FNA) image.
